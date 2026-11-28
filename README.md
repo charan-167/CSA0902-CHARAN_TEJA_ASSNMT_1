@@ -1,9 +1,9 @@
 # CO1 Java Assignment 1 – Campus Smart-Parking System
 
-**Student Name:** YAZHINI.E.M  
-**Register Number:** 192511165
+**Student Name:**  K V CHARAN TEJA 
+**Register Number:** 192424167
 **Java Version:** JDK 8 or later  
-**Repository name:** `CSA09-192511165-Assignment1`
+**Repository name:** `CSA09-192424167-Assignment1`
 
 ## Project contents
 - `Assignment_Report.md` – simple answers and explanations for Tasks 1–12.
